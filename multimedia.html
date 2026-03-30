@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lesotho Lifestyle Magazine - Multimedia</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h2 class="logo">Lesotho Magazine</h2>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="categories.html" class="nav-link">Feature Stories</a></li>
+                <li><a href="article.html" class="nav-link">Entertainment</a></li>
+                <li><a href="multimedia.html" class="nav-link active">Multimedia</a></li>
+                <li><a href="contact.html" class="nav-link">Editorial Team</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="hero" style="background-image: url('https://picsum.photos/1920/600?random=25');">
+        <div class="hero-content">
+            <h1>Multimedia Gallery</h1>
+            <p>Videos, photo essays, and immersive stories from Lesotho.</p>
+        </div>
+    </section>
+
+    <main class="container">
+        <section class="multimedia">
+            <h2>Featured Video Interviews</h2>
+            <div class="video-grid">
+                <article class="video-item" id="video1">
+                    <video width="100%" height="315" controls poster="https://picsum.photos/640/360?random=26">
+                        <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                    <h3>Maletsunyane Falls: Kingdom's Natural Wonder</h3>
+                    <p>Drone footage of Lesotho's highest waterfall.</p>
+                </article>
+                <article class="video-item" id="awards">
+                    <video width="100%" height="315" controls poster="https://picsum.photos/640/360?random=27">
+                        <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                    <h3>Music Awards 2024 Highlights</h3>
+                    <p>Best moments from the ceremony.</p>
+                </article>
+            </div>
+
+            <h2 class="gallery-title" id="gallery">Photo Essays</h2>
+            <div class="image-gallery">
+                <figure>
+                    <img src="https://picsum.photos/300/200?random=28" alt="Mountain Village Life">
+                    <figcaption>Sotho Village Traditions</figcaption>
+                </figure>
+                <figure>
+                    <img src="https://picsum.photos/300/200?random=29" alt="Maseru Street Food">
+                    <figcaption>Street Food Culture</figcaption>
+                </figure>
+                <figure>
+                    <img src="https://picsum.photos/300/200?random=30" alt="Horse Trekking">
+                    <figcaption>Highland Adventures</figcaption>
+                </figure>
+                <figure>
+                    <img src="https://picsum.photos/300/200?random=31" alt="Craft Markets">
+                    <figcaption>Handmade Basotho Crafts</figcaption>
+                </figure>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2024 Lesotho Lifestyle Magazine. | <a href="https://tourism.gov.ls" target="_blank">Lesotho Tourism</a></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
